@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Английский для IT — EduPro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="Index.html" class="logo">
+        <span class="logo__icon">🎓</span>
+        <span class="logo__text">EduPro</span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="Index.html" class="nav__link">Курсы</a></li>
+          <li><a href="Index.html#about" class="nav__link">О нас</a></li>
+          <li><a href="Index.html#contact" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" data-burger>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="course-hero course-hero--english">
+      <div class="container">
+        <a href="Index.html" class="back-link">← Назад к курсам</a>
+        <div class="course-hero__inner">
+          <div class="course-hero__content">
+            <span class="course-hero__badge">🌍 Языки</span>
+            <h1 class="course-hero__title">Английский для IT</h1>
+            <p class="course-hero__desc">Специализированный курс английского для программистов и дизайнеров. Техническая лексика и деловое общение.</p>
+            <div class="course-hero__meta">
+              <span>📚 25 уроков</span>
+              <span>⏱️ 50 часов</span>
+              <span>🌿 Средний</span>
+            </div>
+          </div>
+          <div class="course-hero__icon">🌍</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="course-progress">
+      <div class="container">
+        <div class="progress-bar">
+          <div class="progress-bar__fill" style="width: 0%"></div>
+        </div>
+        <p class="progress-text">Прогресс: <span id="progress-percent">0</span>% (0 из 25 уроков)</p>
+      </div>
+    </section>
+
+    <section class="lessons">
+      <div class="container">
+        <h2 class="lessons__title">Программа курса</h2>
+        
+        <div class="lessons__list">
+          <article class="lesson-card" data-lesson="1">
+            <div class="lesson-card__number">01</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">IT Vocabulary Basics</h3>
+              <p class="lesson-card__desc">Базовая терминология: hardware, software, networking.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=1" class="button button--primary lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="2">
+            <div class="lesson-card__number">02</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Programming Terms</h3>
+              <p class="lesson-card__desc">Термины программирования: variables, functions, classes.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=2" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="3">
+            <div class="lesson-card__number">03</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Reading Documentation</h3>
+              <p class="lesson-card__desc">Чтение технической документации и API reference.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=3" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="4">
+            <div class="lesson-card__number">04</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Writing Code Comments</h3>
+              <p class="lesson-card__desc">Написание комментариев и документации к коду.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=4" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="5">
+            <div class="lesson-card__number">05</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Git & Version Control</h3>
+              <p class="lesson-card__desc">Терминология Git, написание commit messages.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=5" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="6">
+            <div class="lesson-card__number">06</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Bug Reports & Issues</h3>
+              <p class="lesson-card__desc">Описание багов и создание issue на GitHub.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=6" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="7">
+            <div class="lesson-card__number">07</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Code Reviews</h3>
+              <p class="lesson-card__desc">Участие в code review, конструктивная критика.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=7" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="8">
+            <div class="lesson-card__number">08</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Technical Writing</h3>
+              <p class="lesson-card__desc">Написание README, туториалов и гайдов.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=8" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="9">
+            <div class="lesson-card__number">09</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Email Communication</h3>
+              <p class="lesson-card__desc">Деловая переписка с коллегами и клиентами.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=9" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="10">
+            <div class="lesson-card__number">10</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Daily Standups</h3>
+              <p class="lesson-card__desc">Участие в ежедневных митингах и отчёты о работе.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=10" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="11">
+            <div class="lesson-card__number">11</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Sprint Planning</h3>
+              <p class="lesson-card__desc">Обсуждение задач, оценка сроков, приоритизация.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=11" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="12">
+            <div class="lesson-card__number">12</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Technical Presentations</h3>
+              <p class="lesson-card__desc">Подготовка и проведение технических презентаций.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=12" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="13">
+            <div class="lesson-card__number">13</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Job Interview: Introduction</h3>
+              <p class="lesson-card__desc">Самопрезентация и рассказ о своём опыте.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=13" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="14">
+            <div class="lesson-card__number">14</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Technical Interview</h3>
+              <p class="lesson-card__desc">Ответы на технические вопросы, объяснение решений.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=14" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="15">
+            <div class="lesson-card__number">15</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Behavioral Interview</h3>
+              <p class="lesson-card__desc">Поведенческие вопросы, STAR метод.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=15" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="16">
+            <div class="lesson-card__number">16</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Resume & LinkedIn</h3>
+              <p class="lesson-card__desc">Написание резюме и оформление профиля.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=16" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="17">
+            <div class="lesson-card__number">17</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Stack Overflow</h3>
+              <p class="lesson-card__desc">Задавать вопросы и отвечать на Stack Overflow.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=17" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="18">
+            <div class="lesson-card__number">18</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Open Source Contribution</h3>
+              <p class="lesson-card__desc">Участие в open source проектах.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=18" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="19">
+            <div class="lesson-card__number">19</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Remote Work Communication</h3>
+              <p class="lesson-card__desc">Общение в распределённых командах, Slack, Zoom.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=19" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="20">
+            <div class="lesson-card__number">20</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Client Communication</h3>
+              <p class="lesson-card__desc">Общение с заказчиками, сбор требований.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=20" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="21">
+            <div class="lesson-card__number">21</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Design Terminology</h3>
+              <p class="lesson-card__desc">Терминология UI/UX дизайна на английском.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=21" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="22">
+            <div class="lesson-card__number">22</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">DevOps & Cloud</h3>
+              <p class="lesson-card__desc">Терминология DevOps, облачных сервисов.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=22" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="23">
+            <div class="lesson-card__number">23</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Data & Analytics</h3>
+              <p class="lesson-card__desc">Терминология аналитики и работы с данными.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=23" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="24">
+            <div class="lesson-card__number">24</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Security & Privacy</h3>
+              <p class="lesson-card__desc">Терминология информационной безопасности.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=24" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="25">
+            <div class="lesson-card__number">25</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Final Assessment</h3>
+              <p class="lesson-card__desc">Финальное тестирование и симуляция интервью.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=english&lesson=25" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo">
+          <span class="logo__icon">🎓</span>
+          <span class="logo__text">EduPro</span>
+        </span>
+        <p class="footer__copy">© 2025 EduPro. Все права защищены.</p>
+      </div>
+      <nav class="footer__nav">
+        <ul class="footer__list">
+          <li><a href="Index.html">Курсы</a></li>
+          <li><a href="Index.html#about">О нас</a></li>
+          <li><a href="Index.html#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

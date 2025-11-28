@@ -1,0 +1,259 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>EduPro — Онлайн-курсы для вашего развития</title>
+  <meta name="description" content="Качественные онлайн-курсы по программированию, дизайну и маркетингу. Учитесь в удобном темпе с лучшими преподавателями." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="Index.html" class="logo">
+        <span class="logo__icon">🎓</span>
+        <span class="logo__text">EduPro</span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="Index.html" class="nav__link nav__link--active">Курсы</a></li>
+          <li><a href="#about" class="nav__link">О нас</a></li>
+          <li><a href="#contact" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" data-burger>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero секция -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="hero__badge">🚀 Новые курсы каждый месяц</span>
+          <h1 class="hero__title">Освойте новые навыки с <span class="gradient-text">EduPro</span></h1>
+          <p class="hero__lead">Интерактивные онлайн-курсы от экспертов отрасли. Учитесь в своём темпе, получайте сертификаты и развивайте карьеру.</p>
+          <div class="hero__stats">
+            <div class="stat">
+              <span class="stat__number">50+</span>
+              <span class="stat__label">Курсов</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">10K+</span>
+              <span class="stat__label">Студентов</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">95%</span>
+              <span class="stat__label">Довольных</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__shapes">
+            <div class="shape shape--1"></div>
+            <div class="shape shape--2"></div>
+            <div class="shape shape--3"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Каталог курсов -->
+    <section class="courses" id="courses">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Популярные курсы</h2>
+          <p class="section__subtitle">Выберите курс и начните обучение уже сегодня</p>
+        </div>
+
+        <div class="courses__grid">
+          <!-- Курс 1: Веб-разработка -->
+          <article class="course-card">
+            <div class="course-card__badge course-card__badge--popular">Хит</div>
+            <div class="course-card__icon">💻</div>
+            <div class="course-card__content">
+              <h3 class="course-card__title">Веб-разработка с нуля</h3>
+              <p class="course-card__desc">Научитесь создавать современные сайты с HTML, CSS и JavaScript. Практические проекты и поддержка наставника.</p>
+              <div class="course-card__meta">
+                <span class="course-card__duration">📚 12 уроков</span>
+                <span class="course-card__time">⏱️ 24 часа</span>
+              </div>
+              <div class="course-card__footer">
+                <span class="course-card__level">🌱 Начинающий</span>
+                <a href="course-web.html" class="button button--primary">Начать →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Курс 2: UI/UX Дизайн -->
+          <article class="course-card">
+            <div class="course-card__badge course-card__badge--new">Новый</div>
+            <div class="course-card__icon">🎨</div>
+            <div class="course-card__content">
+              <h3 class="course-card__title">UI/UX Дизайн</h3>
+              <p class="course-card__desc">Освойте принципы дизайна интерфейсов, работу в Figma и создание прототипов. Портфолио из 5 проектов.</p>
+              <div class="course-card__meta">
+                <span class="course-card__duration">📚 15 уроков</span>
+                <span class="course-card__time">⏱️ 30 часов</span>
+              </div>
+              <div class="course-card__footer">
+                <span class="course-card__level">🌿 Средний</span>
+                <a href="course-design.html" class="button button--primary">Начать →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Курс 3: Python -->
+          <article class="course-card">
+            <div class="course-card__icon">🐍</div>
+            <div class="course-card__content">
+              <h3 class="course-card__title">Python для начинающих</h3>
+              <p class="course-card__desc">Изучите основы Python: переменные, циклы, функции. Напишете первые программы и скрипты автоматизации.</p>
+              <div class="course-card__meta">
+                <span class="course-card__duration">📚 18 уроков</span>
+                <span class="course-card__time">⏱️ 36 часов</span>
+              </div>
+              <div class="course-card__footer">
+                <span class="course-card__level">🌱 Начинающий</span>
+                <a href="course-python.html" class="button button--primary">Начать →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Курс 4: Маркетинг -->
+          <article class="course-card">
+            <div class="course-card__icon">📈</div>
+            <div class="course-card__content">
+              <h3 class="course-card__title">Digital-маркетинг</h3>
+              <p class="course-card__desc">Узнайте всё о продвижении в интернете: SEO, контент-маркетинг, таргетированная реклама и аналитика.</p>
+              <div class="course-card__meta">
+                <span class="course-card__duration">📚 10 уроков</span>
+                <span class="course-card__time">⏱️ 20 часов</span>
+              </div>
+              <div class="course-card__footer">
+                <span class="course-card__level">🌱 Начинающий</span>
+                <a href="course-marketing.html" class="button button--primary">Начать →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Курс 5: Data Science -->
+          <article class="course-card">
+            <div class="course-card__badge course-card__badge--pro">PRO</div>
+            <div class="course-card__icon">📊</div>
+            <div class="course-card__content">
+              <h3 class="course-card__title">Data Science</h3>
+              <p class="course-card__desc">Погрузитесь в мир данных: анализ, визуализация, машинное обучение. Работа с pandas, numpy и sklearn.</p>
+              <div class="course-card__meta">
+                <span class="course-card__duration">📚 20 уроков</span>
+                <span class="course-card__time">⏱️ 45 часов</span>
+              </div>
+              <div class="course-card__footer">
+                <span class="course-card__level">🌳 Продвинутый</span>
+                <a href="course-datascience.html" class="button button--primary">Начать →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Курс 6: Английский -->
+          <article class="course-card">
+            <div class="course-card__icon">🌍</div>
+            <div class="course-card__content">
+              <h3 class="course-card__title">Английский для IT</h3>
+              <p class="course-card__desc">Специализированный курс английского для программистов и дизайнеров. Техническая лексика и деловое общение.</p>
+              <div class="course-card__meta">
+                <span class="course-card__duration">📚 25 уроков</span>
+                <span class="course-card__time">⏱️ 50 часов</span>
+              </div>
+              <div class="course-card__footer">
+                <span class="course-card__level">🌿 Средний</span>
+                <a href="course-english.html" class="button button--primary">Начать →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features" id="about">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Почему выбирают нас</h2>
+          <p class="section__subtitle">Всё для комфортного и эффективного обучения</p>
+        </div>
+
+        <div class="features__grid">
+          <div class="feature-card">
+            <div class="feature-card__icon">🎯</div>
+            <h3 class="feature-card__title">Практический подход</h3>
+            <p class="feature-card__desc">Минимум теории, максимум практики. Каждый урок — это реальный проект.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card__icon">👨‍🏫</div>
+            <h3 class="feature-card__title">Опытные менторы</h3>
+            <p class="feature-card__desc">Наши преподаватели — практикующие специалисты с многолетним опытом.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card__icon">📱</div>
+            <h3 class="feature-card__title">Учитесь где угодно</h3>
+            <p class="feature-card__desc">Доступ к урокам с любого устройства 24/7. Офлайн-режим для мобильных.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card__icon">🏆</div>
+            <h3 class="feature-card__title">Сертификат</h3>
+            <p class="feature-card__desc">Получите официальный сертификат о прохождении курса для резюме.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA секция -->
+    <section class="cta" id="contact">
+      <div class="container">
+        <div class="cta__card">
+          <div class="cta__content">
+            <h2 class="cta__title">Готовы начать обучение?</h2>
+            <p class="cta__text">Присоединяйтесь к тысячам студентов, которые уже изменили свою карьеру с EduPro</p>
+            <a href="#courses" class="button button--white">Выбрать курс 🎓</a>
+          </div>
+          <div class="cta__decoration">
+            <span class="cta__emoji">🚀</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo">
+          <span class="logo__icon">🎓</span>
+          <span class="logo__text">EduPro</span>
+        </span>
+        <p class="footer__copy">© 2025 EduPro. Все права защищены.</p>
+      </div>
+      <nav class="footer__nav">
+        <ul class="footer__list">
+          <li><a href="Index.html">Курсы</a></li>
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="footer__social">
+        <a href="#" class="social-link">📧 hello@edupro.ru</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

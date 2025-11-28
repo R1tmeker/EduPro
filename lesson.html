@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Урок — EduPro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="Index.html" class="logo">
+        <span class="logo__icon">🎓</span>
+        <span class="logo__text">EduPro</span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="Index.html" class="nav__link">Курсы</a></li>
+          <li><a href="Index.html#about" class="nav__link">О нас</a></li>
+          <li><a href="Index.html#contact" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" data-burger>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="lesson-page">
+    <div class="container">
+      <!-- Навигация по урокам -->
+      <div class="lesson-nav">
+        <a href="#" class="back-link" id="back-to-course">← Вернуться к курсу</a>
+        <div class="lesson-nav__progress">
+          <span id="lesson-counter">Урок 1 из 12</span>
+        </div>
+      </div>
+
+      <!-- Основной контент с сайдбаром -->
+      <div class="lesson-layout">
+        <!-- Контент урока -->
+        <article class="lesson-content">
+          <div class="lesson-content__header">
+            <span class="lesson-content__badge" id="lesson-badge">💻 Веб-разработка</span>
+            <h1 class="lesson-content__title" id="lesson-title">Загрузка...</h1>
+          </div>
+
+          <div class="lesson-content__body" id="lesson-body">
+            <!-- Контент будет загружен через JavaScript -->
+          </div>
+
+          <!-- Интерактивные элементы -->
+          <div class="lesson-interactive">
+            <div class="lesson-quiz" id="lesson-quiz">
+              <h3>🧠 Проверьте себя</h3>
+              <div class="quiz-question" id="quiz-question"></div>
+              <div class="quiz-options" id="quiz-options"></div>
+              <div class="quiz-result" id="quiz-result"></div>
+            </div>
+          </div>
+
+          <!-- Навигация между уроками -->
+          <div class="lesson-navigation">
+            <button class="button button--outline" id="prev-lesson" disabled>
+              ← Предыдущий урок
+            </button>
+            <button class="button button--success" id="complete-lesson">
+              ✓ Урок пройден
+            </button>
+            <button class="button button--primary" id="next-lesson">
+              Следующий урок →
+            </button>
+          </div>
+        </article>
+
+        <!-- Боковая панель -->
+        <aside class="lesson-sidebar">
+          <div class="lesson-sidebar__card">
+            <h3>📋 Содержание урока</h3>
+            <ul class="lesson-toc" id="lesson-toc">
+              <!-- Генерируется динамически -->
+            </ul>
+          </div>
+
+          <div class="lesson-sidebar__card">
+            <h3>📊 Ваш прогресс</h3>
+            <div class="mini-progress">
+              <div class="mini-progress__bar">
+                <div class="mini-progress__fill" id="sidebar-progress" style="width: 0%"></div>
+              </div>
+              <span class="mini-progress__text" id="sidebar-progress-text">0% завершено</span>
+            </div>
+          </div>
+
+          <div class="lesson-sidebar__card">
+            <h3>💡 Совет</h3>
+            <p class="lesson-tip" id="lesson-tip">Практикуйтесь каждый день хотя бы 30 минут для лучшего усвоения материала.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo">
+          <span class="logo__icon">🎓</span>
+          <span class="logo__text">EduPro</span>
+        </span>
+        <p class="footer__copy">© 2025 EduPro. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

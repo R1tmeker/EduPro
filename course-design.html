@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>UI/UX Дизайн — EduPro</title>
+  <meta name="description" content="Освойте принципы дизайна интерфейсов, работу в Figma и создание прототипов. 15 уроков с портфолио." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="Index.html" class="logo">
+        <span class="logo__icon">🎓</span>
+        <span class="logo__text">EduPro</span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="Index.html" class="nav__link">Курсы</a></li>
+          <li><a href="Index.html#about" class="nav__link">О нас</a></li>
+          <li><a href="Index.html#contact" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" data-burger>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="course-hero course-hero--design">
+      <div class="container">
+        <a href="Index.html" class="back-link">← Назад к курсам</a>
+        <div class="course-hero__inner">
+          <div class="course-hero__content">
+            <span class="course-hero__badge">🎨 Дизайн</span>
+            <h1 class="course-hero__title">UI/UX Дизайн</h1>
+            <p class="course-hero__desc">Освойте принципы дизайна интерфейсов, работу в Figma и создание прототипов. Портфолио из 5 проектов.</p>
+            <div class="course-hero__meta">
+              <span>📚 15 уроков</span>
+              <span>⏱️ 30 часов</span>
+              <span>🌿 Средний</span>
+            </div>
+          </div>
+          <div class="course-hero__icon">🎨</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="course-progress">
+      <div class="container">
+        <div class="progress-bar">
+          <div class="progress-bar__fill" style="width: 0%"></div>
+        </div>
+        <p class="progress-text">Прогресс: <span id="progress-percent">0</span>% (0 из 15 уроков)</p>
+      </div>
+    </section>
+
+    <section class="lessons">
+      <div class="container">
+        <h2 class="lessons__title">Программа курса</h2>
+        
+        <div class="lessons__list">
+          <article class="lesson-card" data-lesson="1">
+            <div class="lesson-card__number">01</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Введение в UI/UX</h3>
+              <p class="lesson-card__desc">Различия между UI и UX, роль дизайнера в команде, инструменты.</p>
+              <span class="lesson-card__duration">⏱️ 1.5 часа</span>
+            </div>
+            <a href="lesson.html?course=design&lesson=1" class="button button--primary lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="2">
+            <div class="lesson-card__number">02</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Исследование пользователей</h3>
+              <p class="lesson-card__desc">User research, персоны, Customer Journey Map, интервью.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=design&lesson=2" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="3">
+            <div class="lesson-card__number">03</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Знакомство с Figma</h3>
+              <p class="lesson-card__desc">Интерфейс, основные инструменты, горячие клавиши.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=design&lesson=3" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="4">
+            <div class="lesson-card__number">04</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Теория цвета</h3>
+              <p class="lesson-card__desc">Цветовые модели, палитры, психология цвета в дизайне.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=design&lesson=4" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="5">
+            <div class="lesson-card__number">05</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Типографика</h3>
+              <p class="lesson-card__desc">Выбор шрифтов, иерархия, читаемость, пары шрифтов.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=design&lesson=5" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="6">
+            <div class="lesson-card__number">06</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Сетки и композиция</h3>
+              <p class="lesson-card__desc">Модульные сетки, правило третей, баланс элементов.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=design&lesson=6" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="7">
+            <div class="lesson-card__number">07</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Компоненты в Figma</h3>
+              <p class="lesson-card__desc">Создание и использование компонентов, варианты.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=design&lesson=7" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="8">
+            <div class="lesson-card__number">08</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Дизайн-система</h3>
+              <p class="lesson-card__desc">Создание библиотеки стилей, токены, документация.</p>
+              <span class="lesson-card__duration">⏱️ 2.5 часа</span>
+            </div>
+            <a href="lesson.html?course=design&lesson=8" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="9">
+            <div class="lesson-card__number">09</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Wireframing</h3>
+              <p class="lesson-card__desc">Lo-fi и Hi-fi прототипы, схемы экранов.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=design&lesson=9" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="10">
+            <div class="lesson-card__number">10</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Прототипирование</h3>
+              <p class="lesson-card__desc">Интерактивные прототипы в Figma, переходы, анимации.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=design&lesson=10" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="11">
+            <div class="lesson-card__number">11</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Мобильный дизайн</h3>
+              <p class="lesson-card__desc">Гайдлайны iOS и Android, адаптивность.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=design&lesson=11" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="12">
+            <div class="lesson-card__number">12</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Юзабилити-тестирование</h3>
+              <p class="lesson-card__desc">Методы тестирования, сценарии, анализ результатов.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=design&lesson=12" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="13">
+            <div class="lesson-card__number">13</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Работа с разработчиками</h3>
+              <p class="lesson-card__desc">Передача дизайна, спецификации, Dev Mode в Figma.</p>
+              <span class="lesson-card__duration">⏱️ 1.5 часа</span>
+            </div>
+            <a href="lesson.html?course=design&lesson=13" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="14">
+            <div class="lesson-card__number">14</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Портфолио дизайнера</h3>
+              <p class="lesson-card__desc">Кейсы, презентация проектов, Behance и Dribbble.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=design&lesson=14" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="15">
+            <div class="lesson-card__number">15</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Финальный проект</h3>
+              <p class="lesson-card__desc">Дизайн мобильного приложения от идеи до прототипа.</p>
+              <span class="lesson-card__duration">⏱️ 3.5 часа</span>
+            </div>
+            <a href="lesson.html?course=design&lesson=15" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo">
+          <span class="logo__icon">🎓</span>
+          <span class="logo__text">EduPro</span>
+        </span>
+        <p class="footer__copy">© 2025 EduPro. Все права защищены.</p>
+      </div>
+      <nav class="footer__nav">
+        <ul class="footer__list">
+          <li><a href="Index.html">Курсы</a></li>
+          <li><a href="Index.html#about">О нас</a></li>
+          <li><a href="Index.html#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

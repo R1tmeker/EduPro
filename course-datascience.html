@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Data Science — EduPro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="Index.html" class="logo">
+        <span class="logo__icon">🎓</span>
+        <span class="logo__text">EduPro</span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="Index.html" class="nav__link">Курсы</a></li>
+          <li><a href="Index.html#about" class="nav__link">О нас</a></li>
+          <li><a href="Index.html#contact" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" data-burger>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="course-hero course-hero--datascience">
+      <div class="container">
+        <a href="Index.html" class="back-link">← Назад к курсам</a>
+        <div class="course-hero__inner">
+          <div class="course-hero__content">
+            <span class="course-hero__badge">📊 Data Science</span>
+            <h1 class="course-hero__title">Data Science</h1>
+            <p class="course-hero__desc">Погрузитесь в мир данных: анализ, визуализация, машинное обучение. Работа с pandas, numpy и sklearn.</p>
+            <div class="course-hero__meta">
+              <span>📚 20 уроков</span>
+              <span>⏱️ 45 часов</span>
+              <span>🌳 Продвинутый</span>
+            </div>
+          </div>
+          <div class="course-hero__icon">📊</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="course-progress">
+      <div class="container">
+        <div class="progress-bar">
+          <div class="progress-bar__fill" style="width: 0%"></div>
+        </div>
+        <p class="progress-text">Прогресс: <span id="progress-percent">0</span>% (0 из 20 уроков)</p>
+      </div>
+    </section>
+
+    <section class="lessons">
+      <div class="container">
+        <h2 class="lessons__title">Программа курса</h2>
+        
+        <div class="lessons__list">
+          <article class="lesson-card" data-lesson="1">
+            <div class="lesson-card__number">01</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Введение в Data Science</h3>
+              <p class="lesson-card__desc">Что такое Data Science, карьера, инструменты.</p>
+              <span class="lesson-card__duration">⏱️ 1.5 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=1" class="button button--primary lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="2">
+            <div class="lesson-card__number">02</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Jupyter Notebook</h3>
+              <p class="lesson-card__desc">Работа с ноутбуками, markdown, магические команды.</p>
+              <span class="lesson-card__duration">⏱️ 1.5 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=2" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="3">
+            <div class="lesson-card__number">03</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">NumPy основы</h3>
+              <p class="lesson-card__desc">Массивы, операции, broadcasting.</p>
+              <span class="lesson-card__duration">⏱️ 2.5 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=3" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="4">
+            <div class="lesson-card__number">04</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Pandas: Series и DataFrame</h3>
+              <p class="lesson-card__desc">Структуры данных, индексация, фильтрация.</p>
+              <span class="lesson-card__duration">⏱️ 2.5 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=4" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="5">
+            <div class="lesson-card__number">05</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Очистка данных</h3>
+              <p class="lesson-card__desc">Пропуски, дубликаты, типы данных.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=5" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="6">
+            <div class="lesson-card__number">06</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Exploratory Data Analysis</h3>
+              <p class="lesson-card__desc">Описательная статистика, корреляции, паттерны.</p>
+              <span class="lesson-card__duration">⏱️ 2.5 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=6" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="7">
+            <div class="lesson-card__number">07</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Matplotlib</h3>
+              <p class="lesson-card__desc">Построение графиков, настройка визуализаций.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=7" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="8">
+            <div class="lesson-card__number">08</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Seaborn</h3>
+              <p class="lesson-card__desc">Статистические графики, тепловые карты, пары.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=8" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="9">
+            <div class="lesson-card__number">09</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Статистика для DS</h3>
+              <p class="lesson-card__desc">Распределения, гипотезы, доверительные интервалы.</p>
+              <span class="lesson-card__duration">⏱️ 2.5 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=9" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="10">
+            <div class="lesson-card__number">10</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Введение в ML</h3>
+              <p class="lesson-card__desc">Типы задач, обучение с учителем и без.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=10" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="11">
+            <div class="lesson-card__number">11</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Scikit-learn основы</h3>
+              <p class="lesson-card__desc">API, пайплайны, препроцессинг.</p>
+              <span class="lesson-card__duration">⏱️ 2.5 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=11" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="12">
+            <div class="lesson-card__number">12</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Линейная регрессия</h3>
+              <p class="lesson-card__desc">Модель, метрики, регуляризация.</p>
+              <span class="lesson-card__duration">⏱️ 2.5 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=12" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="13">
+            <div class="lesson-card__number">13</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Логистическая регрессия</h3>
+              <p class="lesson-card__desc">Классификация, ROC-AUC, пороги.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=13" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="14">
+            <div class="lesson-card__number">14</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Деревья решений</h3>
+              <p class="lesson-card__desc">Алгоритм, критерии разбиения, визуализация.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=14" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="15">
+            <div class="lesson-card__number">15</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Ансамбли</h3>
+              <p class="lesson-card__desc">Random Forest, Gradient Boosting, XGBoost.</p>
+              <span class="lesson-card__duration">⏱️ 2.5 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=15" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="16">
+            <div class="lesson-card__number">16</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Кросс-валидация</h3>
+              <p class="lesson-card__desc">Оценка модели, подбор гиперпараметров.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=16" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="17">
+            <div class="lesson-card__number">17</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Feature Engineering</h3>
+              <p class="lesson-card__desc">Создание признаков, отбор, важность.</p>
+              <span class="lesson-card__duration">⏱️ 2.5 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=17" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="18">
+            <div class="lesson-card__number">18</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Кластеризация</h3>
+              <p class="lesson-card__desc">K-means, иерархическая кластеризация, DBSCAN.</p>
+              <span class="lesson-card__duration">⏱️ 2 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=18" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="19">
+            <div class="lesson-card__number">19</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Работа с текстом</h3>
+              <p class="lesson-card__desc">NLP основы, TF-IDF, классификация текстов.</p>
+              <span class="lesson-card__duration">⏱️ 2.5 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=19" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+
+          <article class="lesson-card" data-lesson="20">
+            <div class="lesson-card__number">20</div>
+            <div class="lesson-card__content">
+              <h3 class="lesson-card__title">Финальный проект</h3>
+              <p class="lesson-card__desc">End-to-end ML проект: от EDA до deployment.</p>
+              <span class="lesson-card__duration">⏱️ 4 часа</span>
+            </div>
+            <a href="lesson.html?course=datascience&lesson=20" class="button button--outline lesson-card__btn">Начать урок</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo">
+          <span class="logo__icon">🎓</span>
+          <span class="logo__text">EduPro</span>
+        </span>
+        <p class="footer__copy">© 2025 EduPro. Все права защищены.</p>
+      </div>
+      <nav class="footer__nav">
+        <ul class="footer__list">
+          <li><a href="Index.html">Курсы</a></li>
+          <li><a href="Index.html#about">О нас</a></li>
+          <li><a href="Index.html#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
